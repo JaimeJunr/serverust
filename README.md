@@ -4,6 +4,11 @@
 [![docs.rs](https://docs.rs/serverust-core/badge.svg)](https://docs.rs/serverust-core)
 [![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE)
 
+> [!WARNING]
+> **Projeto em modo de manutenção desde dezembro de 2026.** O serverust não receberá novas funcionalidades. Só falhas de segurança e bugs graves serão corrigidos.
+>
+> Para projetos novos, recomendamos [Axum](https://github.com/tokio-rs/axum) com [`lambda_http`](https://github.com/aws/aws-lambda-rust-runtime), a base sobre a qual o serverust foi construído. As versões publicadas no crates.io continuam disponíveis.
+
 > **Maintainers e AI agents:** leia [`CLAUDE.md`](CLAUDE.md) antes de fazer qualquer mudança.
 
 Framework Rust opinativo para APIs HTTP e **AWS Lambda**, inspirado em Axum + FastAPI + NestJS.
